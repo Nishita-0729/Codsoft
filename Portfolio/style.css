@@ -1,0 +1,50 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fffdfd;
+  color:black;
+}
+
+header {
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+  background: #337cd0;
+  color: white;
+  position: sticky;
+  top: 0;
+}
+
+header nav a {
+  margin: 0 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#about {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+#about img {
+  height: 400px;
+  border-radius: 80%;
+  margin-right: 30px;
+}
+
+footer {
+display: flex;
+  justify-content:center;
+  align-items: center;
+  padding: 5px 5px;
+  background: #337cd0;
+  color: white;
+  position: sticky;
+  top: 0;
+
+}
+
